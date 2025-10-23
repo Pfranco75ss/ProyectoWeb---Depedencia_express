@@ -1,0 +1,18 @@
+# Directorio de dependencias
+node_modules/
+
+# Archivo de variables de entorno (con información sensible)
+.env
+
+# Archivos de depuración y logs
+npm-debug.log
+yarn-error.log
+
+# Archivos específicos de sistemas operativos
+.DS_Store # macOS
+
+# Archivos de editores como VS Code
+.vscode/
+
+# Ignorar archivos temporales o de compilación si los hubiera
+dist/
